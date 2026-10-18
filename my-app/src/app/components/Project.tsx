@@ -10,33 +10,33 @@ type ProjectProps ={
     tech: string[],
 }
 
-export default function Technology({name,image,description,date,github,link, tech} : ProjectProps){
+export default function Project({name,image,description,date,github,link, tech} : ProjectProps){
     return (
-      <div className="flex flex-col rounded-2xl bg-white/5 border border-white/10 p-5 sm:p-7 md:p-10 gap-4 sm:gap-5 md:gap-6 transition-all duration-300 hover:border-sky-400/60">
-        <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 sm:gap-3">
-          <h2 className="self-start rounded-full bg-sky-500/20 text-sky-300 font-bold text-xl sm:text-2xl md:text-3xl px-3 sm:px-4 py-1">{name}</h2>
-          <span className="self-start shrink-0 rounded-full bg-sky-500/20 text-sky-300 text-sm sm:text-base md:text-lg font-bold px-3 sm:px-4 py-1">
-            {date}
-          </span>
+      <div className="flex flex-col rounded-2xl bg-white/5 border border-white/10 p-5 sm:p-7 gap-4 sm:gap-5 transition-colors duration-300 hover:border-sky-400/60">
+        <div className="flex items-center justify-center rounded-xl bg-slate-900/60 p-4">
+          <img
+            src={image}
+            alt={name}
+            className="h-40 sm:h-52 md:h-60 w-auto max-w-full object-contain"
+          />
         </div>
-        <img
-          src={image}
-          alt={name}
-          className="mx-auto h-48 sm:h-72 md:h-80 lg:h-96 w-auto object-contain"
-        />
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-3">
+          <h2 className="text-xl sm:text-2xl font-semibold text-slate-100">{name}</h2>
+          <span className="self-start shrink-0 rounded-full bg-sky-500/15 px-3 py-1 text-sm sm:text-base font-semibold text-sky-300">{date}</span>
+        </div>
+        <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
+          {description}
+        </p>
         <ul className='flex flex-wrap gap-2'>
-          {tech.map((tech => 
+          {tech.map((tech =>
             <li
               key={tech}
-              className="rounded-full bg-sky-500/20 text-sky-300 text-sm sm:text-base md:text-lg font-bold px-3 sm:px-4 py-1"
+              className="rounded-full bg-sky-500/15 text-sky-300 text-xs sm:text-sm font-medium px-3 py-1"
             >
               {tech}
             </li>
           ))}
         </ul>
-        <p className="text-slate-300 text-sm sm:text-base md:text-lg leading-relaxed line-clamp-6">
-          {description}
-        </p>
         <div className="mt-auto flex flex-wrap gap-3 pt-2">
           {link && (
             <a

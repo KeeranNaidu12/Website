@@ -2,21 +2,18 @@ import React from 'react'
 
 type TechnologyProps ={
     name : string,
-    icon : string
+    icon? : string
 }
 
 export default function Technology({name,icon} : TechnologyProps){
     return (
-      <div className="relative group">
-        <div className="pointer-events-none absolute -top-12 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-lg border border-sky-400/40 bg-slate-900 px-3 py-1.5 text-sm font-semibold text-sky-100 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-          {name}
-        </div>
-
-        <div className="flex items-center justify-center aspect-square rounded-2xl bg-white/5 border border-white/10 transition-all duration-300 group-hover:border-sky-400/60 group-hover:-translate-y-1 group-hover:shadow-[0_0_20px_-4px_rgba(56,189,248,0.6)]">
-          <div className="flex items-center justify-center w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 lg:w-20 lg:h-20 rounded-xl bg-white">
-            <img src={icon} alt={name} className="w-7 h-7 sm:w-10 sm:h-10 md:w-12 md:h-12 lg:w-14 lg:h-14" />
-          </div>
-        </div>
+      <div className={`flex items-center gap-2.5 rounded-xl border border-white/10 bg-white/5 py-1.5 pr-3 sm:pr-4 transition-colors duration-200 hover:border-sky-400/60 ${icon ? "pl-1.5" : "pl-3 sm:pl-4 min-h-11 sm:min-h-12"}`}>
+        {icon && (
+          <span className="flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-lg bg-white">
+            <img src={icon} alt="" className="h-5 w-5 sm:h-6 sm:w-6 object-contain" />
+          </span>
+        )}
+        <span className="text-sm sm:text-base font-medium text-slate-200">{name}</span>
       </div>
     );
 }
