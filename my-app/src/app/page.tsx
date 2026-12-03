@@ -185,7 +185,7 @@ export default function Home() {
         >
           <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-10 sm:py-14">
             <p className="text-xs uppercase tracking-[0.3em] text-sky-400/80 text-center">Beyond Work</p>
-            <h2 className="mt-3 pb-2 text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-center bg-gradient-to-r from-sky-300 to-fuchsia-300 bg-clip-text text-transparent">
+            <h2 className="mt-3 pb-2 text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-center bg-linear-to-r from-sky-300 to-fuchsia-300 bg-clip-text text-transparent">
               What I enjoy outside of tech
             </h2>
 
@@ -203,7 +203,7 @@ export default function Home() {
         >
           <div className="relative max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-12 sm:py-16 md:py-20">
             <p className="text-xs uppercase tracking-[0.3em] text-sky-400/80 text-center">Skills</p>
-            <h2 className="mt-3 pb-2 text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-center bg-gradient-to-r from-sky-300 to-fuchsia-300 bg-clip-text text-transparent">
+            <h2 className="mt-3 pb-2 text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-center bg-linear-to-r from-sky-300 to-fuchsia-300 bg-clip-text text-transparent">
               Skills &amp; tools I bring
             </h2>
             <p className="mt-3 max-w-2xl mx-auto text-center text-sm sm:text-base text-slate-400">
@@ -221,7 +221,7 @@ export default function Home() {
                 </h3>
                 <div className="mt-5 sm:mt-6 grid gap-4 sm:gap-5 md:grid-cols-2">
                   {part.groups.map((category) => (
-                    <div key={category.title} className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 sm:p-6">
+                    <div key={category.title} className="rounded-2xl border border-white/10 bg-white/3 p-5 sm:p-6">
                       <h4 className="mb-4 text-base sm:text-lg font-semibold text-slate-200">
                         {category.title}
                       </h4>

@@ -9,7 +9,7 @@ export default function Projects() {
             <p className="text-xs sm:text-sm uppercase tracking-[0.3em] text-sky-400/80 text-center">
               Projects
             </p>
-            <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-center bg-gradient-to-r from-sky-300 to-fuchsia-300 bg-clip-text text-transparent">
+            <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-center bg-linear-to-r from-sky-300 to-fuchsia-300 bg-clip-text text-transparent">
               Projects I have worked on
             </h1>
 
@@ -20,6 +20,15 @@ export default function Projects() {
                 description="Working under the supervision of Dr Abdallah Mohamed on a gamification platform that will be integrated into Canvas courses. I build the user interface and the algorithms that decide how rewards are earned, and I write unit and end-to-end tests to make sure the system works as expected before it reaches students."
                 date="January 2026 - Present"
                 tech={["TypeScript", "React", "Node.js", "SQL", "MariaDB", "Cypress"]}
+              />
+              <Project
+                name="FireWatch"
+                image="/project_icons/FireWatch.png"
+                description="An SMS check-in app for wildfire evacuations, built with a team of 5 at the BC Hacks 2026 hackathon. A street captain texts every home at once, and replies update a live map showing who is safe and who needs help. I built the AI reader with Groq, which understands replies in any language and can flag someone for help but never overlook them. I also added roles for helper captains and deployed the app with Docker. In a load test it handled 500 households, processing each reply in 24 ms."
+                date="November 2026"
+                github="https://github.com/KeeranNaidu12/BCHacks2026"
+                link="https://firewatch-zsuk.onrender.com"
+                tech={["Python", "Flask", "React", "TypeScript", "PostgreSQL", "Groq AI", "Twilio"]}
               />
               <Project
                 name="Vancouver Intersection Crash Risk"

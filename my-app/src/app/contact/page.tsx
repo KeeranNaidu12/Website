@@ -12,7 +12,7 @@ export default function Contact() {
         <p className="text-xs sm:text-sm uppercase tracking-[0.3em] text-sky-400/80 text-center">
           Contact
         </p>
-        <h1 className="text-center text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight bg-gradient-to-r from-sky-300 to-fuchsia-300 bg-clip-text text-transparent">
+        <h1 className="text-center text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight bg-linear-to-r from-sky-300 to-fuchsia-300 bg-clip-text text-transparent">
           Get in touch
         </h1>
         <p className="mt-4 mb-10 sm:mb-14 max-w-xl mx-auto text-center text-sm sm:text-base md:text-lg text-slate-400">
